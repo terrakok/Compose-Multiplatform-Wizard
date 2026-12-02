@@ -18,8 +18,8 @@ plugins {
 kotlin {
     android {
         namespace = "org.company.app"
-        compileSdk = 37
-        minSdk = 23
+        compileSdk { version = release(37) { minorApiLevel = 1 } }
+        minSdk = 24
         androidResources.enable = true
         compilerOptions { jvmTarget = JvmTarget.JVM_17 }
     }

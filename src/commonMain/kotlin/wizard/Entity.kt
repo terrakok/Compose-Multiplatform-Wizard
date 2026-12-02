@@ -34,7 +34,7 @@ val DefaultAppIcon = AppIcon(
     cornerRadiusPercent = 22,
 )
 
-const val GRADLE_VERSION = "9.8.1"
+const val GRADLE_VERSION = "9.9.3"
 
 @Serializable
 data class ProjectInfo(
@@ -45,8 +45,8 @@ data class ProjectInfo(
     val platforms: Set<ProjectPlatform>,
     val gradleVersion: String = GRADLE_VERSION,
     //https://gradle.org/release-checksums/
-    val gradleVersionSha: String = "dce76f55f8e251a3a1f130eb120f30b3d271de2b76c9b0729d316b5a1b6dc01f",
-    val androidMinSdk: Int = 23,
+    val gradleVersionSha: String = "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b",
+    val androidMinSdk: Int = 24,
     val androidTargetSdk: Int = 37,
     val dependencies: Set<Dependency>,
     val addTests: Boolean = true,

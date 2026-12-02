@@ -20,7 +20,7 @@ class AndroidAppBuildGradleKts(info: ProjectInfo) : ProjectFile {
         appendLine("")
         appendLine("android {")
         appendLine("    namespace = \"${info.packageId}.androidApp\"")
-        appendLine("    compileSdk = ${info.androidTargetSdk}")
+        appendLine("    compileSdk { version = release(${info.androidTargetSdk}) { minorApiLevel = 1 } }")
         appendLine("")
         appendLine("    defaultConfig {")
         appendLine("        minSdk = ${info.androidMinSdk}")

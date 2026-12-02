@@ -47,7 +47,7 @@ class SharedBuildGradleKts(info: ProjectInfo) : ProjectFile {
         if (info.hasPlatform(ProjectPlatform.Android)) {
             appendLine("    android {")
             appendLine("        namespace = \"${info.packageId}\"")
-            appendLine("        compileSdk = ${info.androidTargetSdk}")
+            appendLine("        compileSdk { version = release(${info.androidTargetSdk}) { minorApiLevel = 1 } }")
             appendLine("        minSdk = ${info.androidMinSdk}")
             appendLine("        androidResources.enable = true")
             appendLine("        compilerOptions { jvmTarget = JvmTarget.JVM_17 }")

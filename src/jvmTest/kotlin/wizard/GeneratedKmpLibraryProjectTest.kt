@@ -156,7 +156,7 @@ class GeneratedKmpLibraryProjectTest {
                     "plugins {",
                     """
                         plugins {
-                            id("io.github.ben-manes.versions").version("0.66.0")
+                            id("io.github.ben-manes.versions").version("0.67.0")
                     """.trimIndent()
                 )
             )

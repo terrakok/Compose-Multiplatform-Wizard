@@ -1,8 +1,8 @@
 plugins {
-    kotlin("multiplatform").version("2.4.21")
-    kotlin("plugin.serialization").version("2.4.21")
+    kotlin("multiplatform").version("2.5.0")
+    kotlin("plugin.serialization").version("2.5.0")
     id("com.github.gmazzo.buildconfig").version("6.1.2")
-    id("io.github.ben-manes.versions").version("0.66.0")
+    id("io.github.ben-manes.versions").version("0.67.0")
 }
 
 repositories {
@@ -21,7 +21,7 @@ kotlin {
     }
     sourceSets {
         commonMain.dependencies {
-            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
         }
         jsMain.dependencies {
             implementation(kotlinWrappers.react)
